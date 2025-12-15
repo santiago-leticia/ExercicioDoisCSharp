@@ -1,0 +1,14 @@
+C:\Users\Pichau\source\repos\exercicioSegunda\exercicioSegunda\bin\Debug\net10.0\exercicioSegunda.exe
+C:\Users\Pichau\source\repos\exercicioSegunda\exercicioSegunda\bin\Debug\net10.0\exercicioSegunda.deps.json
+C:\Users\Pichau\source\repos\exercicioSegunda\exercicioSegunda\bin\Debug\net10.0\exercicioSegunda.runtimeconfig.json
+C:\Users\Pichau\source\repos\exercicioSegunda\exercicioSegunda\bin\Debug\net10.0\exercicioSegunda.dll
+C:\Users\Pichau\source\repos\exercicioSegunda\exercicioSegunda\bin\Debug\net10.0\exercicioSegunda.pdb
+C:\Users\Pichau\source\repos\exercicioSegunda\exercicioSegunda\obj\Debug\net10.0\exercicioSegunda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pichau\source\repos\exercicioSegunda\exercicioSegunda\obj\Debug\net10.0\exercicioSegunda.AssemblyInfoInputs.cache
+C:\Users\Pichau\source\repos\exercicioSegunda\exercicioSegunda\obj\Debug\net10.0\exercicioSegunda.AssemblyInfo.cs
+C:\Users\Pichau\source\repos\exercicioSegunda\exercicioSegunda\obj\Debug\net10.0\exercicioSegunda.csproj.CoreCompileInputs.cache
+C:\Users\Pichau\source\repos\exercicioSegunda\exercicioSegunda\obj\Debug\net10.0\exercicioSegunda.dll
+C:\Users\Pichau\source\repos\exercicioSegunda\exercicioSegunda\obj\Debug\net10.0\refint\exercicioSegunda.dll
+C:\Users\Pichau\source\repos\exercicioSegunda\exercicioSegunda\obj\Debug\net10.0\exercicioSegunda.pdb
+C:\Users\Pichau\source\repos\exercicioSegunda\exercicioSegunda\obj\Debug\net10.0\exercicioSegunda.genruntimeconfig.cache
+C:\Users\Pichau\source\repos\exercicioSegunda\exercicioSegunda\obj\Debug\net10.0\ref\exercicioSegunda.dll

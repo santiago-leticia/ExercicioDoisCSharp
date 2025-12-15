@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pichau\\source\\repos\\exercicioSegunda\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC31764-AB2A-4982-AD3C-E9C69BD09A66}|exercicioSegunda\\exercicioSegunda.csproj|c:\\users\\pichau\\source\\repos\\exerciciosegunda\\exerciciosegunda\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FC31764-AB2A-4982-AD3C-E9C69BD09A66}|exercicioSegunda\\exercicioSegunda.csproj|solutionrelative:exerciciosegunda\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC31764-AB2A-4982-AD3C-E9C69BD09A66}|exercicioSegunda\\exercicioSegunda.csproj|c:\\users\\pichau\\source\\repos\\exerciciosegunda\\exerciciosegunda\\exerciciosegunda.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7FC31764-AB2A-4982-AD3C-E9C69BD09A66}|exercicioSegunda\\exercicioSegunda.csproj|solutionrelative:exerciciosegunda\\exerciciosegunda.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "exercicioSegunda",
+              "DocumentMoniker": "C:\\Users\\Pichau\\source\\repos\\exercicioSegunda\\exercicioSegunda\\exercicioSegunda.csproj",
+              "RelativeDocumentMoniker": "exercicioSegunda\\exercicioSegunda.csproj",
+              "ToolTip": "C:\\Users\\Pichau\\source\\repos\\exercicioSegunda\\exercicioSegunda\\exercicioSegunda.csproj",
+              "RelativeToolTip": "exercicioSegunda\\exercicioSegunda.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-15T13:56:11.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pichau\\source\\repos\\exercicioSegunda\\exercicioSegunda\\Program.cs",
+              "RelativeDocumentMoniker": "exercicioSegunda\\Program.cs",
+              "ToolTip": "C:\\Users\\Pichau\\source\\repos\\exercicioSegunda\\exercicioSegunda\\Program.cs",
+              "RelativeToolTip": "exercicioSegunda\\Program.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAuwHYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T13:27:17.824Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
